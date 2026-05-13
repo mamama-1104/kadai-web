@@ -1,0 +1,58 @@
+@import url();
+
+header{
+    height: 100vh;
+    width: 100vw;
+    background-color: blueviolet;
+}
+
+.main{
+    height: 100vh;
+    width: 100vw;
+    background-color: aqua;
+}
+
+.aside{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(255, 183, 0);
+}
+
+.footer{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(255, 0, 191);
+}
+
+
+@media(min-width:600px){
+
+.header{
+    height: 100vh;
+    width: 100vw;
+    background-color: blueviolet;
+}
+
+.main{
+    height: 100vh;
+    background-color: aqua;
+    width: 67%;
+    float: left;
+    padding: 0 2.5rem 0 2.5rem;
+}
+
+
+.aside{
+    display: flex;
+    height: 100vh;
+    width: 26%;
+    background-color: rgb(255, 183, 0);
+}
+
+.footer{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(255, 0, 191);
+}
+
+}
